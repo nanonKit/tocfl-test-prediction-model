@@ -1,0 +1,7 @@
+# Public showcase repo: files arrive only through tools/export_showcase.ps1 in the private repo
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
